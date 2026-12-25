@@ -4,15 +4,15 @@
     "url": "https://RecoveryDharma.org/",
     "icon": "https://icons.duckduckgo.com/ip3/recoverydharma.org.ico",
     "slug": "recovery-dharma-global-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.79%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.75%",
-    "uptimeMonth": "94.60%",
-    "uptimeYear": "99.20%",
+    "uptimeDay": "89.21%",
+    "uptimeWeek": "91.55%",
+    "uptimeMonth": "94.25%",
+    "uptimeYear": "99.17%",
     "time": 269,
-    "timeDay": 70,
-    "timeWeek": 243,
+    "timeDay": 117,
+    "timeWeek": 255,
     "timeMonth": 225,
     "timeYear": 259,
     "dailyMinutesDown": {
@@ -31,7 +31,8 @@
       "2026-12-18": 459,
       "2026-12-17": 149,
       "2026-12-19": 272,
-      "2026-12-20": 22
+      "2026-12-20": 22,
+      "2026-12-25": 155
     }
   },
   {
@@ -45,9 +46,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 344,
-    "timeDay": 371,
-    "timeWeek": 312,
+    "time": 343,
+    "timeDay": 308,
+    "timeWeek": 320,
     "timeMonth": 230,
     "timeYear": 341,
     "dailyMinutesDown": {
